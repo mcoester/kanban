@@ -1,0 +1,31 @@
+#taskList {
+    background-color: rgb(14, 14, 14);
+    height: 60%;
+    width: 12rem;
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    border-radius: 8px;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+#input {
+    margin-top: 1rem;
+    text-align: center;
+    color: white;
+    background-color: rgb(14, 14, 14);
+    border: none;
+    border-bottom: 1px solid white;
+    height: 5%;
+    font-size: large;
+    width: 90%;
+}
+
+#input:focus {
+    outline: none;
+}

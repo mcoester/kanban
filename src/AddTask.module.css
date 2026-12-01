@@ -1,0 +1,39 @@
+#container {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr;
+}
+
+
+#taskInput{
+    width: 90%;
+    height: 80%;
+    background-color: rgb(48, 48, 48);
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+}
+
+#taskInput:focus {
+  outline: none;
+}
+
+#button {
+    height: 50%;
+    border-radius: 8px;
+    justify-self: start;
+    align-self: center;
+    margin-left: 0.3rem;
+    background-color: rgb(53, 53, 240);
+    color: white;
+    font-size: smaller;
+}
+
+#button:hover {
+    cursor: pointer;
+}
